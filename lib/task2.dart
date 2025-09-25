@@ -12,7 +12,7 @@ void Task2(List<String> cart) {
   for (int i = 0; i < cart.length; i++) { 
     if (cost.containsKey(cart[i]) == false) {
       cost[cart[i]] = 0; // 목록에 없는 물품을 자동으로 추가
-      print(cost[cart[i]]); // 추가된 물품확인
+      print(cost.containsKey(cart[i])); // 추가된 물품확인
       print(cart[i] + '의 가격을 등록해 주세요.');
       return;
     } else {
