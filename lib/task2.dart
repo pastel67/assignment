@@ -14,7 +14,7 @@ void Task2(List<String> cart) {
       print(cart[i] + '의 가격을 등록해 주세요.');
       return;
     } else {
-      totalPrice += cost[cart[i]]! ; 
+      totalPrice += cost[cart[i]]?? 0 ; 
     } 
   }
   
