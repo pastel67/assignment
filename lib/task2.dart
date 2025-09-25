@@ -11,6 +11,7 @@ void Task2(List<String> cart) {
 // 리스트의 물품을 목록과 비교해 가격 합산, 목록에 없는 물품이 들어온 경우 계산 중단
   for (int i = 0; i < cart.length; i++) { 
     if (cost.containsKey(cart[i]) == false) {
+      cost[cart[i]] = 0; // 목록에 없는 물품을 자동으로 추가
       print(cart[i] + '의 가격을 등록해 주세요.');
       return;
     } else {
